@@ -32,5 +32,8 @@ install libary
 รัน migration เพื่อสร้าง table พื้นฐาน
 python manage.py migrate
 
+ต้อง createsuperuser ก่อน
+python manage.py createsuperuser
+
 Runserver django
 python manage.py runserver
